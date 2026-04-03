@@ -1,16 +1,50 @@
-## Hi there 👋
+# Hi, I'm Divyanka Mishra 👋
 
-<!--
-**divyankaa20/divyankaa20** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 B.Tech (AIML) Student  
+💻 Python & Machine Learning Enthusiast  
+🚀 Building AI-driven real-world projects  
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 About Me
+- 🎯 Interested in AI, Machine Learning & Web Development  
+- 💡 Working on real-world problem-solving projects  
+- 📈 Continuously learning and improving my technical skills  
+
+---
+
+## 🛠️ Skills
+- Python 🐍  
+- Machine Learning 🤖  
+- HTML, CSS, JavaScript 🌐  
+- Flask  
+
+---
+
+## 📌 Projects
+
+### 🎰 AI Casino Manager ✅
+- Predicts player behavior using Machine Learning  
+- Optimizes engagement strategies  
+
+### 💳 Credit Card Fraud Detection ✅
+- Detects fraudulent transactions using ML  
+
+### 🚑 Emergency Health Support System 🔄
+- A system designed to provide quick assistance in emergency situations  
+
+### 🔐 Random Password Generator ✅
+- Generates secure passwords using Python  
+
+### 🎮 Number Guessing Game ✅
+- Interactive game based on logical conditions  
+
+---
+
+## 📫 Contact Me
+- 📧 Email: mishradivya1221@gmail.com
+- 💼 LinkedIn: https://www.linkedin.com/in/divyankamishra20
+
+---
+
+⭐ Thanks for visiting my profile!
